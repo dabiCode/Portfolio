@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio (React + Vite)
 
 ## Run it
@@ -17,3 +18,6 @@ npm run dev      # open http://localhost:5173
 1. Push this folder to a GitHub repo.
 2. Go to vercel.com → New Project → import the repo → Deploy.
    Every push after that updates the site automatically.
+=======
+# Portfolio
+>>>>>>> e85d3784c679a643d98e7c6791c29ff0a32f4bb9
